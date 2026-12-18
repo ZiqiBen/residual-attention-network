@@ -111,9 +111,9 @@ python plot_results.py \
 - **Optimizer:** SGD with Nesterov momentum 0.9 and weight decay 1e-4.
 - **Schedule:** initial learning rate 0.1, multi-step decay.
 - **Primary metric:** test top-1 accuracy selected by best validation accuracy.
-- **Fairness:** baseline and attention models use the same split, transforms, optimizer, schedule, epochs, and seeds. The default baseline width gives approximately 4.25M parameters versus 4.31M for the attention model; exact counts are reported alongside accuracy.
+- **Fairness:** baseline and attention models use the same split, transforms, optimizer, schedule, epochs, and seeds. The default baseline width gives approximately 1.06M parameters versus 1.08M for the attention model; exact counts are reported alongside accuracy.
 
-The original paper trained much larger models for 160,000 iterations. The default 80-epoch schedule is a compute-aware course-project protocol, not an exact reproduction. Increase `epochs` and adjust `milestones` in the JSON files if resources allow.
+The original paper trained much larger models for 160,000 iterations. The default 30-epoch schedule is a compute-aware course-project protocol chosen after benchmarking the available Apple MPS hardware, not an exact reproduction. Increase `epochs` and adjust `milestones` in the JSON files if resources allow.
 
 ## Expected result table
 
