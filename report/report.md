@@ -3,7 +3,7 @@
 **Student:** [Name]
 **Course:** Neural Networks and Deep Learning
 **Date:** [Date]
-**Repository:** [ADD FINAL GITHUB URL]
+**Repository:** https://github.com/ZiqiBen/residual-attention-network
 
 ## Abstract
 
